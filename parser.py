@@ -79,8 +79,8 @@ def np_chunk(tree):
     """
     chunks = []
     for subtree in tree.subtrees(lambda t: t.label() == "NP"):
-    if len(list(subtree.subtrees(lambda t: t.label() == "NP"))) == 1:
-    chunks.append(subtree)
+        if len(list(subtree.subtrees(lambda t: t.label() == "NP"))) == 1:
+            chunks.append(subtree)
     return chunks
 
 
